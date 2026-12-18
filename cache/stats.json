@@ -53,7 +53,7 @@
   },
   "KJG19/kjg19": {
     "commits": 12,
-    "pushedAt": "2026-12-16T19:56:26Z"
+    "pushedAt": "2026-12-17T16:38:45Z"
   },
   "KJG19/my_website": {
     "commits": 1,
@@ -74,21 +74,5 @@
   "KJG19/webdev2quiz": {
     "commits": 4,
     "pushedAt": "2024-12-08T23:40:13Z"
-  },
-  "RISE-sait/Rise-Admin-Shad-Version": {
-    "commits": 159,
-    "pushedAt": "2026-02-24T21:16:45Z"
-  },
-  "RISE-sait/RiseMobile": {
-    "commits": 0,
-    "pushedAt": "2026-03-25T17:55:30Z"
-  },
-  "RISE-sait/RisePublicWebsite": {
-    "commits": 88,
-    "pushedAt": "2026-09-28T18:12:32Z"
-  },
-  "RISE-sait/api": {
-    "commits": 11,
-    "pushedAt": "2026-03-17T16:22:27Z"
   }
 }
